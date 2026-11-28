@@ -3,15 +3,17 @@
   "name": "com.garphield/garphield",
   "title": "Garphield",
   "description": "Build, style, lay out, share and export network graphs from tables and graph files.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://garphield.com/docs/agents/",
+  "repository": {
+    "url": "https://github.com/ammil-industries/garphield-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://garphield.com/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
+      "sizes": ["any"]
     }
   ],
   "remotes": [
@@ -25,7 +27,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "garphield-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -40,9 +42,5 @@
         }
       ]
     }
-  ],
-  "repository": {
-    "url": "https://github.com/ammil-industries/garphield-mcp",
-    "source": "github"
-  }
+  ]
 }

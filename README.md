@@ -41,7 +41,7 @@ set it up, give it [SETUP.md](SETUP.md).
 
 | Tool | What it does |
 | --- | --- |
-| `garphield_create` | Builds a graph from node and link tables (CSV), node-link JSON, GEXF, GraphML, GML, edge lists, Matrix Market or graph6, or from a GitHub, Google Sheets or Wikipedia table URL |
+| `garphield_create` | Builds a graph from node and link tables (CSV), node-link JSON, Cytoscape JSON (`.cyjs`), GEXF, GraphML, GML, edge lists, Matrix Market or graph6, or from a GitHub, Google Sheets or Wikipedia table URL |
 | `garphield_inspect` | Lists the graph's fields, the channels each one can drive, and a readability grade |
 | `garphield_style` | Binds colour, size, link width, shape and other channels to fields or to measures such as degree, PageRank and Louvain communities |
 | `garphield_focus` | Highlights a set of nodes or a path, and fades or hides the rest |
