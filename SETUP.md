@@ -3,6 +3,9 @@
 Instructions an AI coding assistant can follow to connect Garphield. Give your
 assistant this file's URL and ask it to set Garphield up.
 
+Garphield needs no account, no sign-in, no API key and no download step. Add
+the server to the client, restart, and it works.
+
 ## Choose a server
 
 - **Hosted** (`https://mcp.garphield.com/mcp`): no install and no account. Use
