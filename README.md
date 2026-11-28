@@ -34,7 +34,8 @@ claude mcp add garphield -- npx -y garphield-mcp
 ```
 
 Setup for Claude Desktop, Codex, Cursor and others is in the
-[agents guide](https://garphield.com/docs/agents/).
+[agents guide](https://garphield.com/docs/agents/). To have your AI assistant
+set it up, give it [SETUP.md](SETUP.md).
 
 ## Tools
 
