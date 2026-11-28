@@ -1,0 +1,11 @@
+name: Feature request
+description: Something you'd like the MCP server to do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want to do
+      description: The task, and the prompt you'd like to work.
+    validations:
+      required: true

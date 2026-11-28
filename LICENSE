@@ -1,0 +1,45 @@
+Garphield Proprietary License
+End-user terms for garphield-mcp
+
+Copyright (c) 2026 Ammil Industries Ltd. All rights reserved.
+
+This license covers the garphield-mcp software and its documentation (the
+"Software"), except for the third-party components identified below. By
+installing or running the Software you accept these terms.
+
+1. Free use. Ammil Industries Ltd. ("Ammil") grants you a non-exclusive,
+   non-transferable, revocable license to install and run the Software, free
+   of charge, for any purpose, including commercial use.
+
+2. Restrictions. You may not, and may not permit others to:
+   (a) modify, adapt, translate or create derivative works of the Software;
+   (b) reverse engineer, decompile or disassemble the Software, except to
+       the extent applicable law expressly permits it despite this
+       restriction;
+   (c) copy, redistribute, publish, sublicense, rent, lease, lend or sell the
+       Software, or make it available to third parties as a standalone
+       product or as part of another product or service, other than by
+       pointing them to Ammil's own distribution of it; or
+   (d) remove or alter any copyright, license or other notice in the
+       Software.
+
+3. Changes to these terms. Ammil may change or withdraw the free terms in
+   section 1 for any future version of the Software. A version you have
+   already obtained stays under the terms it was distributed with.
+
+4. Ownership. Ammil and its licensors keep all rights, title and interest in
+   the Software. No rights are granted except as stated in this license.
+
+5. Termination. This license ends automatically if you breach it. On
+   termination you must stop using the Software and delete your copies.
+
+Third-party components, including portions inherited from Placemark, are
+licensed solely under the terms identified in THIRD_PARTY_NOTICES.md. Nothing
+in this license limits rights granted by those third-party licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL AMMIL
+INDUSTRIES LTD. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

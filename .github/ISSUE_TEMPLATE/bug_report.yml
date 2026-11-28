@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in the Garphield MCP server or package doesn't work.
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Which server
+      options:
+        - Hosted (mcp.garphield.com)
+        - Local npm package (garphield-mcp)
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: AI client and version
+      placeholder: e.g. Claude iOS app, Claude Desktop 1.2, ChatGPT web, Cursor 2.1
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The prompt you used, what you expected and what you got. Paste the tool error if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: A small example, if you can share one
+      description: Don't paste private data. A few rows that reproduce the problem are ideal.

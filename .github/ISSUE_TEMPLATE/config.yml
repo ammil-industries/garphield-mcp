@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://garphield.com/docs/agents/
+    about: Setup for each AI client, tools and examples.
+  - name: Private questions
+    url: mailto:contact@garphield.com
+    about: For anything you don't want to post publicly.
