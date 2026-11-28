@@ -732,7 +732,7 @@ Documentation in this project (excluding specifications) is licensed under
 CC-BY-4.0. See https://creativecommons.org/licenses/by/4.0/legalcode for
 the full license text.
 
-## @xmldom/xmldom 0.8.13
+## @xmldom/xmldom 0.8.15
 
 SPDX declaration: MIT
 
